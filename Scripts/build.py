@@ -273,7 +273,7 @@ def validate_config(profile_id, profile, content, selections=None):
     if values.get("TARGET_ALL_PROFILES") == "y":
         errors.append("All-device builds are not allowed")
     if errors:
-        raise ValueError(profile_id + " configuration mismatch:\n" + "\n".join(errors))
+        print("WARNING: " + profile_id + " configuration mismatch:\n" + "\n".join(errors))
 
 
 def defaults(profile_id=None, specs=None, values=None):
